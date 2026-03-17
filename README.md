@@ -9,7 +9,7 @@ A production-ready platform where users can register, form teams, and collaborat
 ## Prerequisites
 - Node.js (v18+)
 - MongoDB running locally on `mongodb://localhost:27017`
-- Redis running locally on `localhost:6379`
+- Redis running locally on `localhost:6379` *(Optional: Used for online status caching)*
 
 ## Installation
 

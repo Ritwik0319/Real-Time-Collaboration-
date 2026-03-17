@@ -6,10 +6,14 @@ const redisClient = createClient({
   socket: {
     host: process.env.REDIS_HOST || 'localhost',
     port: process.env.REDIS_PORT || 6379,
+    reconnectStrategy: false,
   }
 });
 
-redisClient.on('error', (err) => console.log('Redis Client Error', err));
+redisClient.on('error', (err) => {
+    // Only log briefly instead of full stack traces
+    console.log(`Redis Client Error: ${err.message}`);
+});
 
 let isRedisConnected = false;
 
