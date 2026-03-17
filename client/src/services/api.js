@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: 'http://localhost:5000/api',
+    //baseURL: 'https://real-time-collaboration-zp8k.onrender.com',
+    // baseURL: 'http://localhost:5000',
 });
 
 // Add a request interceptor to attach token

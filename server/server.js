@@ -49,11 +49,11 @@ app.set("io", io);
 setupSocketHandlers(io);
 
 // Routes
-app.use("/api/auth", authRoutes);
-app.use("/api/teams", teamRoutes);
-app.use("/api/documents", documentRoutes);
-app.use("/api/tasks", taskRoutes);
-app.use("/api/chat", chatRoutes);
+app.use("/auth", authRoutes);
+app.use("/teams", teamRoutes);
+app.use("/documents", documentRoutes);
+app.use("/tasks", taskRoutes);
+app.use("/chat", chatRoutes);
 
 // Health route
 app.get("/", (req, res) => {
